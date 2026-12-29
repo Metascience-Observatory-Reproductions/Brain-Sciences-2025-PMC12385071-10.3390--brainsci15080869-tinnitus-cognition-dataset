@@ -1,0 +1,241 @@
+sheet_row,Group,Age,Gender,Education,Hearing_Loss,Depression,Poor_Sleep,Hypertension,Diabetes,Stroke,Mini_Cog,SPMSQ,Tinnitus_Type,Tinnitus_Laterality,Tinnitus_Duration,THI_Score,VAS_Severity
+2,Tinnitus,75.59,Male,Secondary,0,0,1,0,1,0,2.17,6.94,Subjective,Unilateral,>5 years,34.69,1
+3,Tinnitus,71.44,Female,Tertiary,0,1,1,0,1,0,2.43,5.31,Subjective,Unilateral,6-12 months,45.69,3
+4,Tinnitus,76.58,Male,Tertiary,1,0,1,1,1,0,3.2,9.08,Subjective,Bilateral,<6 months,15.06,0
+5,Tinnitus,82.3,Female,Secondary,0,0,1,1,0,0,3.25,8.2,Subjective,Unilateral,6-12 months,22.57,10
+6,Tinnitus,70.81,Female,Secondary,1,0,1,1,1,0,3.62,6.64,Subjective,Bilateral,6-12 months,66.01,10
+7,Tinnitus,70.81,Female,Primary,0,0,1,0,1,0,5.16,6.99,Subjective,Bilateral,1-5 years,28.86,10
+8,Tinnitus,82.67,Male,Secondary,1,0,1,1,0,0,2.67,7.25,Objective,Unilateral,6-12 months,21.06,8
+9,Tinnitus,77.36,Female,No Formal,0,0,0,0,1,0,1.96,4.05,Subjective,Unilateral,>5 years,52.73,5
+10,Tinnitus,69.27,Male,Secondary,1,0,0,0,0,0,1.3,6.6,Subjective,Bilateral,1-5 years,65.71,0
+11,Tinnitus,75.89,Male,Secondary,1,1,0,0,1,0,2.04,5.98,Subjective,Unilateral,>5 years,56.38,0
+12,Tinnitus,69.31,Male,Primary,0,1,0,1,1,0,2.83,5.53,Objective,Bilateral,<6 months,61.92,5
+13,Tinnitus,69.29,Female,Secondary,1,0,1,0,1,0,4.92,6.55,Subjective,Bilateral,>5 years,26.86,3
+14,Tinnitus,73.92,Female,No Formal,1,0,1,1,0,0,2.28,9.5,Subjective,Bilateral,>5 years,13.56,3
+15,Tinnitus,59.83,Male,No Formal,0,0,0,0,0,0,3.13,7.86,Objective,Unilateral,1-5 years,72.03,10
+16,Tinnitus,61.06,Male,Tertiary,0,0,0,1,0,0,2.85,6.14,Objective,Bilateral,1-5 years,35.55,5
+17,Tinnitus,68.66,Male,Secondary,1,0,0,1,0,1,4.22,7.76,Subjective,Bilateral,>5 years,36.98,10
+18,Tinnitus,65.72,Female,Primary,0,0,1,0,0,0,5.75,8.94,Subjective,Bilateral,6-12 months,68.56,6
+19,Tinnitus,74.4,Male,Secondary,1,0,1,1,1,0,2.26,8.26,Subjective,Unilateral,1-5 years,53.12,8
+20,Tinnitus,66.4,Female,Tertiary,1,0,1,1,1,0,2.31,7.03,Objective,Bilateral,6-12 months,51.12,9
+21,Tinnitus,63.1,Male,Primary,1,1,1,0,0,0,4.06,6.03,Subjective,Bilateral,<6 months,85.3,4
+22,Tinnitus,81.93,Female,Secondary,0,0,0,0,1,0,3.65,7.94,Subjective,Unilateral,6-12 months,29.13,8
+23,Tinnitus,70.86,Male,Primary,0,1,0,0,1,1,4.98,7.51,Objective,Unilateral,<6 months,60.56,3
+24,Tinnitus,72.78,Male,No Formal,0,0,1,0,1,0,3.54,8.22,Subjective,Unilateral,<6 months,43.14,9
+25,Tinnitus,63.02,Male,Secondary,0,0,0,1,1,0,2.46,7.85,Subjective,Bilateral,<6 months,47.37,1
+26,Tinnitus,68.78,Female,Secondary,1,1,0,1,1,0,3.54,8.44,Subjective,Bilateral,>5 years,72.57,2
+27,Tinnitus,73.07,Female,Secondary,1,0,1,1,0,0,4.13,6.19,Subjective,Bilateral,1-5 years,52.16,10
+28,Tinnitus,64.81,Male,Secondary,1,0,1,1,0,0,3.81,8.82,Subjective,Unilateral,>5 years,52.77,0
+29,Tinnitus,74.8,Female,Tertiary,1,1,1,0,0,0,3.45,7.23,Subjective,Unilateral,1-5 years,63.45,5
+30,Tinnitus,68.41,Female,Secondary,1,1,1,0,0,0,4.09,9.9,Subjective,Bilateral,6-12 months,34.7,5
+31,Tinnitus,70.43,Female,Secondary,0,0,1,1,0,0,4.2,5.97,Subjective,Bilateral,1-5 years,25.22,0
+32,Tinnitus,68.4,Male,Tertiary,1,0,1,1,1,0,4.45,9.42,Objective,Bilateral,1-5 years,21.1,10
+33,Tinnitus,84.45,Male,Primary,1,0,1,0,0,0,3.61,7.23,Subjective,Unilateral,<6 months,2.67,2
+34,Tinnitus,72.25,Male,Secondary,1,0,1,1,0,1,2.68,6.02,Objective,Bilateral,1-5 years,83.12,4
+35,Tinnitus,65.42,Female,Primary,0,0,0,0,1,0,3.04,6.26,Subjective,Unilateral,6-12 months,19.94,2
+36,Tinnitus,77.72,Female,No Formal,0,0,1,1,0,0,4.25,6.5,Objective,Bilateral,1-5 years,37.57,9
+37,Tinnitus,64.36,Female,Tertiary,1,0,0,0,0,0,1.94,7.55,Subjective,Bilateral,1-5 years,36.46,2
+38,Tinnitus,73.71,Male,Tertiary,1,0,1,1,0,1,3.29,7.69,Subjective,Bilateral,<6 months,48.15,9
+39,Tinnitus,59.52,Male,Secondary,0,0,0,0,0,0,2.42,6.14,Subjective,Bilateral,<6 months,58.31,2
+40,Tinnitus,63.65,Female,Secondary,1,1,1,0,1,0,2.9,6.92,Objective,Unilateral,>5 years,59.21,4
+41,Tinnitus,73.63,Female,Primary,0,1,1,1,0,0,4.33,9.99,Subjective,Unilateral,1-5 years,30.34,4
+42,Tinnitus,77.17,Female,Primary,0,0,0,0,0,1,3.09,9.4,Subjective,Bilateral,<6 months,38.66,3
+43,Tinnitus,73.46,Female,Primary,1,0,0,0,1,0,2.92,7.57,Subjective,Bilateral,>5 years,47.65,0
+44,Tinnitus,71.58,Female,Secondary,1,0,0,0,0,0,1.32,7,Subjective,Unilateral,<6 months,37.03,4
+45,Tinnitus,70.37,Male,Secondary,0,1,1,1,0,0,3.72,7.12,Subjective,Unilateral,1-5 years,74.15,9
+46,Tinnitus,62.67,Male,Secondary,1,1,1,0,0,0,3.61,7.82,Subjective,Unilateral,>5 years,51.82,4
+47,Tinnitus,67.63,Female,Primary,1,1,0,0,0,0,5.34,5.5,Subjective,Bilateral,6-12 months,56.7,3
+48,Tinnitus,69.33,Female,Tertiary,0,1,0,1,0,0,2.52,6.58,Subjective,Unilateral,<6 months,55.26,5
+49,Tinnitus,79.25,Male,Tertiary,0,0,0,0,1,0,3.12,4.58,Subjective,Unilateral,<6 months,65.47,9
+50,Tinnitus,74.59,Male,Secondary,0,0,0,0,1,0,3.15,7.52,Subjective,Unilateral,6-12 months,45.62,3
+51,Tinnitus,60.81,Female,Secondary,0,0,1,0,0,1,4.67,7.87,Subjective,Unilateral,<6 months,16.06,6
+52,Tinnitus,74.46,Male,Secondary,1,0,0,1,0,0,2.76,6.26,Subjective,Unilateral,1-5 years,49.99,6
+53,Tinnitus,69.82,Male,Primary,1,1,1,1,1,1,3.19,9.19,Subjective,Bilateral,<6 months,28.97,1
+54,Tinnitus,67.91,Female,Secondary,0,0,1,0,1,0,3.56,5.21,Subjective,Unilateral,1-5 years,31.43,2
+55,Tinnitus,76.34,Female,Tertiary,1,0,1,0,0,0,3.08,4.87,Subjective,Bilateral,>5 years,53.73,0
+56,Tinnitus,79.08,Female,No Formal,1,0,1,1,0,0,2.36,7.27,Subjective,Unilateral,>5 years,66.77,7
+57,Tinnitus,78.43,Male,Primary,0,0,1,0,0,0,3.09,8.44,Subjective,Bilateral,1-5 years,42.43,8
+58,Tinnitus,66.85,Female,No Formal,1,0,1,0,1,0,4.09,9.34,Subjective,Bilateral,6-12 months,48.18,3
+59,Tinnitus,70.32,Male,No Formal,1,0,0,1,1,0,1.7,6.3,Subjective,Bilateral,1-5 years,76.04,5
+60,Tinnitus,74.51,Male,Tertiary,1,1,1,0,1,0,3.02,8.48,Subjective,Bilateral,1-5 years,46.82,8
+61,Tinnitus,78.72,Female,Secondary,1,0,0,1,0,0,2.07,6.9,Subjective,Unilateral,1-5 years,94.03,5
+62,Tinnitus,69.21,Female,Secondary,1,0,1,1,1,0,4.23,6.7,Subjective,Unilateral,<6 months,53.31,8
+63,Tinnitus,71.13,Female,Primary,1,1,1,1,0,0,1.13,8.2,Subjective,Bilateral,>5 years,6.78,3
+64,Tinnitus,65.1,Female,Secondary,1,0,0,0,1,0,2.23,7.88,Subjective,Bilateral,1-5 years,57.07,7
+65,Tinnitus,64.52,Female,Secondary,0,0,1,1,0,0,3.3,4.71,Subjective,Bilateral,6-12 months,49.62,8
+66,Tinnitus,77.65,Male,Primary,0,0,1,1,0,0,4.65,9.05,Subjective,Bilateral,6-12 months,67.8,3
+67,Tinnitus,81.21,Male,Secondary,0,1,1,1,0,0,2.8,8.91,Objective,Bilateral,6-12 months,55.46,4
+68,Tinnitus,71.87,Male,Secondary,0,0,1,1,1,0,2.24,6.06,Subjective,Bilateral,>5 years,39.23,7
+69,Tinnitus,78.9,Male,Secondary,1,1,0,0,1,0,5.01,7.51,Subjective,Unilateral,1-5 years,17.51,9
+70,Tinnitus,74.71,Female,Secondary,1,1,1,1,1,0,1.22,7.65,Subjective,Bilateral,>5 years,37.82,5
+71,Tinnitus,68.12,Male,No Formal,0,1,0,1,0,0,0.36,7.32,Subjective,Bilateral,<6 months,24.99,6
+72,Tinnitus,74.7,Female,Secondary,1,1,1,0,0,0,3.37,6.17,Subjective,Unilateral,6-12 months,30.39,2
+73,Tinnitus,82.4,Female,Secondary,0,1,0,1,0,0,2.3,6,Subjective,Bilateral,1-5 years,53.77,6
+74,Tinnitus,72.11,Female,Secondary,1,1,0,1,0,0,1.71,6.91,Subjective,Unilateral,<6 months,75.4,7
+75,Tinnitus,82.57,Male,Tertiary,0,0,0,1,0,0,3.68,8.62,Subjective,Bilateral,6-12 months,49.89,9
+76,Tinnitus,55.21,Female,Secondary,1,1,1,1,1,1,3.15,7.72,Subjective,Unilateral,>5 years,18.08,5
+77,Tinnitus,77.72,Male,Primary,0,1,1,1,0,1,2.23,6.42,Subjective,Bilateral,<6 months,50.89,9
+78,Tinnitus,72.91,Male,Primary,1,0,1,1,0,0,1.41,8.05,Subjective,Bilateral,1-5 years,65.93,8
+79,Tinnitus,70.38,Female,Secondary,0,0,0,1,0,0,3.86,2.91,Subjective,Unilateral,6-12 months,29.8,5
+80,Tinnitus,72.94,Male,No Formal,1,0,0,0,0,0,3.61,8.58,Objective,Bilateral,<6 months,39.32,8
+81,Tinnitus,59.34,Male,Secondary,1,1,0,1,1,0,2.76,4.48,Subjective,Bilateral,6-12 months,42.29,3
+82,Tinnitus,70.9,Female,Tertiary,0,1,1,0,1,0,4.98,6.44,Subjective,Bilateral,>5 years,26.3,7
+83,Tinnitus,74.68,Male,Secondary,1,1,0,0,0,0,1.65,5.36,Subjective,Unilateral,>5 years,54.97,10
+84,Tinnitus,82.01,Female,Secondary,0,1,0,1,1,0,1.13,5.11,Subjective,Unilateral,>5 years,39.58,3
+85,Tinnitus,68.95,Female,Secondary,0,1,1,0,0,0,2.08,8.6,Objective,Unilateral,1-5 years,50.39,1
+86,Tinnitus,67.05,Female,Secondary,1,1,1,1,1,0,2.82,6.29,Subjective,Bilateral,<6 months,24.25,9
+87,Tinnitus,69.06,Male,Secondary,0,1,0,0,0,0,3.15,7.44,Objective,Bilateral,1-5 years,33.25,10
+88,Tinnitus,78.33,Male,Tertiary,0,1,0,1,1,0,2.59,6.88,Subjective,Bilateral,1-5 years,56.45,8
+89,Tinnitus,74.49,Female,Secondary,0,0,0,1,0,0,3.27,7.63,Objective,Bilateral,>5 years,34.54,4
+90,Tinnitus,68.88,Male,Tertiary,1,1,1,1,0,0,1.44,7.06,Subjective,Bilateral,<6 months,76.54,3
+91,Tinnitus,75.7,Female,Tertiary,1,1,0,0,1,0,4.52,5.13,Subjective,Bilateral,1-5 years,34.01,1
+92,Tinnitus,72.97,Female,Primary,0,0,1,1,0,0,2.78,8.36,Subjective,Unilateral,<6 months,46.49,0
+93,Tinnitus,78.67,Female,Primary,0,0,1,0,0,0,4.14,6.25,Subjective,Bilateral,6-12 months,60.65,10
+94,Tinnitus,67.75,Male,Primary,1,1,1,1,0,0,3.26,4.74,Subjective,Unilateral,1-5 years,13.63,6
+95,Tinnitus,70.2,Male,No Formal,0,0,0,0,0,0,3.39,6.34,Subjective,Bilateral,1-5 years,6.78,5
+96,Tinnitus,69.78,Female,Primary,1,0,0,1,0,0,3.52,9.08,Subjective,Bilateral,6-12 months,11.49,1
+97,Tinnitus,62.77,Male,Secondary,1,1,0,0,1,0,3.38,8.16,Subjective,Bilateral,6-12 months,67.25,7
+98,Tinnitus,74.28,Male,Primary,1,0,1,1,1,0,3.6,6.45,Subjective,Unilateral,1-5 years,30.96,10
+99,Tinnitus,74.05,Female,Secondary,1,0,0,1,1,0,4.39,6.45,Subjective,Unilateral,>5 years,93.16,3
+100,Tinnitus,72.37,Female,Tertiary,0,1,1,1,0,0,3.09,6.49,Subjective,Unilateral,>5 years,30.72,7
+101,Tinnitus,70.81,Female,No Formal,1,1,0,1,1,0,3.68,9.9,Subjective,Unilateral,>5 years,45.69,6
+102,Tinnitus,63.08,Female,Tertiary,0,0,1,1,0,0,2.77,7.49,Subjective,Unilateral,>5 years,72.84,4
+103,Tinnitus,69.59,Male,Primary,0,0,1,1,0,0,4.51,7.56,Subjective,Bilateral,6-12 months,82.12,9
+104,Tinnitus,70.1,Female,Primary,0,1,1,0,0,1,2.1,8.41,Subjective,Bilateral,1-5 years,83.23,9
+105,Tinnitus,67.09,Female,Secondary,1,1,1,1,0,0,4.92,7.29,Subjective,Unilateral,1-5 years,66.17,7
+106,Tinnitus,71.29,Male,Secondary,1,1,0,1,1,0,2.82,6.58,Subjective,Unilateral,6-12 months,62.48,8
+107,Tinnitus,74.98,Male,Tertiary,0,0,1,1,1,0,1.24,6.67,Subjective,Bilateral,>5 years,53.85,4
+108,Tinnitus,84.68,Female,Tertiary,0,0,1,1,0,0,3.02,6.85,Subjective,Bilateral,<6 months,57.57,9
+109,Tinnitus,73.48,Female,Tertiary,1,1,0,1,0,0,2.09,6.9,Subjective,Bilateral,>5 years,30.98,4
+110,Tinnitus,74.02,Female,Primary,0,0,1,1,0,0,3.83,7.98,Subjective,Bilateral,1-5 years,25.64,1
+111,Tinnitus,71.85,Female,Primary,0,0,0,1,0,0,2.13,7.02,Subjective,Bilateral,1-5 years,41.93,4
+112,Tinnitus,59.79,Male,Tertiary,0,1,0,0,1,0,2.36,7.99,Objective,Bilateral,1-5 years,38.6,2
+113,Tinnitus,72.17,Male,Tertiary,0,1,0,0,0,0,0.72,6.84,Subjective,Bilateral,>5 years,32.94,6
+114,Tinnitus,72.73,Female,Tertiary,0,0,1,1,0,0,2.35,7.06,Subjective,Unilateral,1-5 years,55.93,9
+115,Tinnitus,88.45,Female,Secondary,1,0,0,1,0,0,0.11,4.11,Subjective,Bilateral,1-5 years,61.11,4
+116,Tinnitus,71.08,Female,Secondary,0,0,0,0,1,0,1.06,8.25,Subjective,Unilateral,<6 months,43.77,7
+117,Tinnitus,74.31,Female,Tertiary,0,0,1,1,0,0,3.74,7.44,Subjective,Bilateral,1-5 years,71.55,0
+118,Tinnitus,72.11,Male,Secondary,1,1,1,1,0,0,3.77,8.37,Objective,Unilateral,<6 months,19.17,2
+119,Tinnitus,64.7,Male,Tertiary,1,0,0,1,1,0,3.36,2.84,Subjective,Bilateral,1-5 years,38.13,2
+120,Tinnitus,79.81,Female,Tertiary,1,0,0,0,0,0,1.77,9.92,Subjective,Bilateral,1-5 years,27.66,8
+121,Tinnitus,77.26,Female,Secondary,0,1,0,0,1,0,2.82,6.75,Objective,Bilateral,1-5 years,4.67,4
+122,Non-Tinnitus,60.73,Male,Tertiary,1,0,0,1,1,0,4.24,7.08,None,None,None,0,0
+123,Non-Tinnitus,77.05,Male,Secondary,1,0,0,0,0,0,3.3,7.95,None,None,None,0,0
+124,Non-Tinnitus,65.9,Male,Secondary,0,0,1,0,1,0,4.66,9.48,None,None,None,0,0
+125,Non-Tinnitus,65.45,Male,Secondary,0,0,0,0,0,0,6.03,7.48,None,None,None,0,0
+126,Non-Tinnitus,71.39,Female,Tertiary,1,1,0,0,0,0,2.69,7.97,None,None,None,0,0
+127,Non-Tinnitus,76.95,Female,Secondary,0,0,1,1,1,0,2.06,8.09,None,None,None,0,0
+128,Non-Tinnitus,64.25,Female,Primary,1,1,1,0,0,0,3.84,9.02,None,None,None,0,0
+129,Non-Tinnitus,70.57,Female,Secondary,0,0,0,1,1,0,4.28,5.37,None,None,None,0,0
+130,Non-Tinnitus,72.73,Female,Primary,1,0,0,0,0,0,3.28,7.3,None,None,None,0,0
+131,Non-Tinnitus,74.28,Female,Secondary,0,1,1,0,0,0,5.06,8.27,None,None,None,0,0
+132,Non-Tinnitus,71.25,Male,Secondary,0,0,0,0,1,0,2.1,9.44,None,None,None,0,0
+133,Non-Tinnitus,68.06,Female,Tertiary,0,1,0,0,1,0,4.25,7.44,None,None,None,0,0
+134,Non-Tinnitus,65.35,Female,Secondary,0,0,0,0,0,0,2.88,5.81,None,None,None,0,0
+135,Non-Tinnitus,70.72,Female,Tertiary,1,0,1,1,0,0,5.34,8.75,None,None,None,0,0
+136,Non-Tinnitus,63.92,Male,Tertiary,0,1,0,0,1,0,5.63,7.27,None,None,None,0,0
+137,Non-Tinnitus,53.06,Male,Primary,0,0,1,0,0,0,2.71,6.62,None,None,None,0,0
+138,Non-Tinnitus,72.77,Male,Secondary,0,0,0,1,0,0,2.94,7.28,None,None,None,0,0
+139,Non-Tinnitus,75.52,Female,Secondary,0,0,1,0,0,0,4.43,7.8,None,None,None,0,0
+140,Non-Tinnitus,56.34,Female,Secondary,0,1,1,0,0,0,3.11,7.31,None,None,None,0,0
+141,Non-Tinnitus,64.28,Male,Secondary,1,0,0,1,0,0,3.47,5.42,None,None,None,0,0
+142,Non-Tinnitus,73.84,Female,Tertiary,0,0,1,0,0,0,3.55,9.08,None,None,None,0,0
+143,Non-Tinnitus,82.29,Male,Tertiary,0,0,0,0,0,0,1.49,9.52,None,None,None,0,0
+144,Non-Tinnitus,70.33,Male,Secondary,0,1,1,0,0,0,3.51,8.79,None,None,None,0,0
+145,Non-Tinnitus,65.94,Male,Secondary,0,1,0,0,1,0,2.79,6.68,None,None,None,0,0
+146,Non-Tinnitus,69.14,Female,Tertiary,0,0,0,0,0,0,3,7.78,None,None,None,0,0
+147,Non-Tinnitus,78.28,Female,Tertiary,1,0,1,0,0,0,5.05,8.01,None,None,None,0,0
+148,Non-Tinnitus,66.42,Male,Tertiary,1,0,1,0,0,0,2.19,8.73,None,None,None,0,0
+149,Non-Tinnitus,65.52,Female,No Formal,1,0,0,1,0,0,4.38,8.81,None,None,None,0,0
+150,Non-Tinnitus,67.38,Male,Secondary,1,0,0,0,0,0,3.22,7.15,None,None,None,0,0
+151,Non-Tinnitus,64.61,Female,Primary,0,0,0,0,0,0,3.22,8.12,None,None,None,0,0
+152,Non-Tinnitus,70.93,Female,Secondary,1,0,0,1,0,0,4.36,8.56,None,None,None,0,0
+153,Non-Tinnitus,79.75,Female,Primary,0,0,0,0,0,0,3.88,9.74,None,None,None,0,0
+154,Non-Tinnitus,72.11,Male,Secondary,0,0,1,0,1,0,4.12,8.85,None,None,None,0,0
+155,Non-Tinnitus,68.73,Female,Tertiary,0,0,0,1,0,0,4.55,8.95,None,None,None,0,0
+156,Non-Tinnitus,68.5,Female,Primary,0,0,0,0,0,0,3.17,8.12,None,None,None,0,0
+157,Non-Tinnitus,61.03,Male,Secondary,1,0,0,0,1,0,2.87,9.68,None,None,None,0,0
+158,Non-Tinnitus,75.39,Female,Secondary,0,0,0,0,0,0,2.37,8.5,None,None,None,0,0
+159,Non-Tinnitus,69.75,Male,Secondary,0,0,1,1,0,0,2.65,7,None,None,None,0,0
+160,Non-Tinnitus,69.15,Female,Primary,0,0,0,1,0,0,6.65,9.68,None,None,None,0,0
+161,Non-Tinnitus,88.95,Male,Secondary,0,0,0,1,1,0,4.84,8.84,None,None,None,0,0
+162,Non-Tinnitus,71.96,Female,Tertiary,0,1,0,0,0,0,2.09,7.5,None,None,None,0,0
+163,Non-Tinnitus,65.8,Female,Primary,0,0,0,1,0,0,2.12,7.45,None,None,None,0,0
+164,Non-Tinnitus,67.71,Male,Primary,0,0,1,0,0,0,4.03,8.37,None,None,None,0,0
+165,Non-Tinnitus,76.95,Male,Secondary,0,0,1,1,0,0,4.1,8.57,None,None,None,0,0
+166,Non-Tinnitus,70.87,Male,Tertiary,0,0,0,1,0,0,4.1,8.25,None,None,None,0,0
+167,Non-Tinnitus,61.77,Male,Tertiary,1,0,0,0,1,0,3.25,8.39,None,None,None,0,0
+168,Non-Tinnitus,75.61,Male,Tertiary,0,1,1,0,0,1,3.39,10.03,None,None,None,0,0
+169,Non-Tinnitus,66.29,Female,Secondary,1,0,1,1,0,0,3.87,9.28,None,None,None,0,0
+170,Non-Tinnitus,81.21,Male,Secondary,0,0,1,1,0,0,3.61,8.24,None,None,None,0,0
+171,Non-Tinnitus,76.55,Male,No Formal,0,0,1,1,0,0,1.17,9.13,None,None,None,0,0
+172,Non-Tinnitus,67.58,Female,Secondary,1,0,0,0,0,0,3.28,6.8,None,None,None,0,0
+173,Non-Tinnitus,77.73,Male,Tertiary,0,0,0,0,0,0,2.62,8.49,None,None,None,0,0
+174,Non-Tinnitus,70.61,Female,Secondary,0,0,0,1,0,0,3.71,10.15,None,None,None,0,0
+175,Non-Tinnitus,75.22,Female,Tertiary,0,0,0,1,0,0,6.68,7.76,None,None,None,0,0
+176,Non-Tinnitus,73.06,Female,Tertiary,0,1,1,1,0,0,3.91,7.02,None,None,None,0,0
+177,Non-Tinnitus,65.24,Female,Primary,0,0,1,0,0,0,3.19,7.25,None,None,None,0,0
+178,Non-Tinnitus,66.43,Female,Tertiary,1,0,0,0,0,0,4.5,6.73,None,None,None,0,0
+179,Non-Tinnitus,76.26,Male,Primary,0,0,0,1,0,0,4.03,7.09,None,None,None,0,0
+180,Non-Tinnitus,68.24,Male,Secondary,1,0,0,0,0,0,3.97,7.58,None,None,None,0,0
+181,Non-Tinnitus,67.84,Male,Primary,0,1,1,1,0,0,4.16,6.36,None,None,None,0,0
+182,Non-Tinnitus,64.6,Female,No Formal,1,0,0,1,1,0,5.7,8.04,None,None,None,0,0
+183,Non-Tinnitus,72.7,Male,Secondary,0,1,0,0,0,0,2.32,9.08,None,None,None,0,0
+184,Non-Tinnitus,82.32,Female,Secondary,0,0,0,0,0,0,4.02,6.95,None,None,None,0,0
+185,Non-Tinnitus,63.94,Female,Secondary,1,0,0,0,0,0,2.54,9.81,None,None,None,0,0
+186,Non-Tinnitus,70.35,Female,Secondary,0,1,0,0,0,0,4.11,8.62,None,None,None,0,0
+187,Non-Tinnitus,78.5,Female,No Formal,0,0,1,1,0,0,2.55,9.24,None,None,None,0,0
+188,Non-Tinnitus,69.74,Male,Primary,0,1,1,0,0,0,3.08,7.24,None,None,None,0,0
+189,Non-Tinnitus,72.87,Female,Secondary,0,0,1,1,0,1,3.21,9.03,None,None,None,0,0
+190,Non-Tinnitus,63.97,Female,Secondary,0,0,1,0,0,0,4.55,6.73,None,None,None,0,0
+191,Non-Tinnitus,72.72,Male,Tertiary,0,1,0,1,0,0,4.49,9.07,None,None,None,0,0
+192,Non-Tinnitus,69.11,Male,Secondary,1,0,0,0,0,0,2.2,8.22,None,None,None,0,0
+193,Non-Tinnitus,76,Female,Tertiary,1,1,0,1,1,0,3.58,8.67,None,None,None,0,0
+194,Non-Tinnitus,77.18,Female,Tertiary,0,0,1,1,0,0,2.77,6.63,None,None,None,0,0
+195,Non-Tinnitus,85.41,Female,Secondary,0,0,0,0,0,0,2.19,6.96,None,None,None,0,0
+196,Non-Tinnitus,73.61,Female,Tertiary,0,0,0,1,0,0,3.29,8.72,None,None,None,0,0
+197,Non-Tinnitus,72.12,Female,Secondary,0,1,0,0,1,0,3.19,6.9,None,None,None,0,0
+198,Non-Tinnitus,71.35,Female,Secondary,0,0,0,1,0,0,6.09,8.57,None,None,None,0,0
+199,Non-Tinnitus,68.14,Male,Tertiary,0,0,0,1,1,0,3.98,6.41,None,None,None,0,0
+200,Non-Tinnitus,72.2,Male,Secondary,0,0,0,1,0,1,2.06,9.02,None,None,None,0,0
+201,Non-Tinnitus,68.48,Male,Tertiary,0,0,1,1,0,0,2.92,6.57,None,None,None,0,0
+202,Non-Tinnitus,71.2,Female,Tertiary,0,0,0,0,0,0,4.6,8.67,None,None,None,0,0
+203,Non-Tinnitus,77.94,Female,Tertiary,0,0,1,1,1,0,5.73,8.76,None,None,None,0,0
+204,Non-Tinnitus,64.3,Female,Tertiary,0,0,1,0,0,0,1.84,7.2,None,None,None,0,0
+205,Non-Tinnitus,76.9,Male,Secondary,0,0,1,0,0,0,1.53,8.71,None,None,None,0,0
+206,Non-Tinnitus,77.94,Female,Secondary,1,0,0,0,0,0,5.5,8.33,None,None,None,0,0
+207,Non-Tinnitus,69.52,Female,Secondary,1,0,0,0,0,0,3.93,7.38,None,None,None,0,0
+208,Non-Tinnitus,57.75,Female,Secondary,0,1,0,0,1,0,2.6,6.83,None,None,None,0,0
+209,Non-Tinnitus,66.64,Female,Secondary,0,0,1,0,0,1,4.09,5.7,None,None,None,0,0
+210,Non-Tinnitus,77.82,Male,Tertiary,0,0,0,1,0,0,0.73,8.43,None,None,None,0,0
+211,Non-Tinnitus,70.08,Female,Tertiary,0,0,0,1,0,0,3.52,6.17,None,None,None,0,0
+212,Non-Tinnitus,64.34,Male,Secondary,1,0,0,0,1,0,3.87,8.13,None,None,None,0,0
+213,Non-Tinnitus,67.25,Male,Primary,0,0,0,0,0,0,4.5,7.71,None,None,None,0,0
+214,Non-Tinnitus,75.14,Female,Secondary,0,1,1,0,0,0,2.45,8.82,None,None,None,0,0
+215,Non-Tinnitus,73.42,Female,Primary,0,1,0,1,0,0,3.61,7.66,None,None,None,0,0
+216,Non-Tinnitus,68.81,Female,Tertiary,0,0,0,0,1,0,2.54,7.63,None,None,None,0,0
+217,Non-Tinnitus,68.06,Female,Secondary,0,0,1,0,0,0,3.79,8.88,None,None,None,0,0
+218,Non-Tinnitus,67.91,Female,Primary,1,0,0,0,1,0,2.57,8.42,None,None,None,0,0
+219,Non-Tinnitus,64.8,Female,No Formal,0,0,0,1,0,1,3.09,8.39,None,None,None,0,0
+220,Non-Tinnitus,79.69,Female,Secondary,0,0,0,0,0,0,2.46,8.57,None,None,None,0,0
+221,Non-Tinnitus,68.32,Male,Secondary,0,0,1,1,0,0,4.21,6.21,None,None,None,0,0
+222,Non-Tinnitus,77.35,Male,Secondary,0,0,1,1,0,0,4.43,8.91,None,None,None,0,0
+223,Non-Tinnitus,79.14,Male,Primary,1,1,1,0,0,0,3.27,8.74,None,None,None,0,0
+224,Non-Tinnitus,76.07,Male,Secondary,1,0,0,1,0,0,3.56,6.82,None,None,None,0,0
+225,Non-Tinnitus,67.68,Male,Secondary,0,0,0,1,0,0,1.98,7.73,None,None,None,0,0
+226,Non-Tinnitus,72.58,Male,Tertiary,0,1,1,1,0,0,3.2,7.97,None,None,None,0,0
+227,Non-Tinnitus,70.07,Male,Secondary,1,0,0,0,0,0,3.47,7.86,None,None,None,0,0
+228,Non-Tinnitus,64.91,Female,Secondary,1,0,0,0,0,0,6.3,8.41,None,None,None,0,0
+229,Non-Tinnitus,72.11,Male,Primary,0,0,1,1,1,0,2.34,9.71,None,None,None,0,0
+230,Non-Tinnitus,63.29,Male,Tertiary,1,0,0,0,0,0,5.07,9.3,None,None,None,0,0
+231,Non-Tinnitus,77.18,Male,Secondary,0,0,0,0,1,0,4.58,6.47,None,None,None,0,0
+232,Non-Tinnitus,67.48,Female,Tertiary,0,0,1,1,0,0,3.82,8.75,None,None,None,0,0
+233,Non-Tinnitus,71.39,Male,Primary,0,0,1,0,0,0,5.38,9.59,None,None,None,0,0
+234,Non-Tinnitus,71.87,Male,Secondary,1,0,0,0,0,0,3.91,8.48,None,None,None,0,0
+235,Non-Tinnitus,68.69,Female,No Formal,1,1,0,0,0,0,3.93,9.31,None,None,None,0,0
+236,Non-Tinnitus,73.65,Male,Secondary,0,0,0,1,0,0,3.46,10.39,None,None,None,0,0
+237,Non-Tinnitus,67.42,Male,Tertiary,0,0,0,0,0,0,4.82,9.23,None,None,None,0,0
+238,Non-Tinnitus,75.32,Male,Secondary,0,0,1,0,0,0,4.68,8.31,None,None,None,0,0
+239,Non-Tinnitus,62.31,Male,No Formal,1,0,1,1,0,0,2.86,9.25,None,None,None,0,0
+240,Non-Tinnitus,70.95,Male,No Formal,0,0,0,1,1,0,2.12,8.19,None,None,None,0,0
+241,Non-Tinnitus,81.59,Male,Secondary,0,0,1,1,0,0,3.3,8.05,None,None,None,0,0
