@@ -304,8 +304,9 @@ paper) of this study.
 
 ## Status
 
-- Found with `rngdetect` version 0.6.1 (Europe PMC table screen, with the data file of the
-  paper's Zenodo record, 2026-12-29).
+- Found with `rngdetect` version 0.6.1 (screen of the data file from the paper's Zenodo record,
+  2026-12-29). The file was screened after a public post on X by @nikete had reported a NumPy
+  seed-42 match in it; the replay here was made independently.
 - Reviewer verdict: *pending*.
 - The authors and the journal have not been contacted.
 - This repository documents a reproducible numerical match and does not establish how or why
